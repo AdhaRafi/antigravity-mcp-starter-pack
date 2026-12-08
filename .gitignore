@@ -1,0 +1,14 @@
+# Never commit real MCP configs or secrets
+mcp_config.json
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+dbhub.toml
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
