@@ -10,6 +10,17 @@
   "bin": {
     "ag-mcp": "bin/cli.js"
   },
+  "files": [
+    "bin/",
+    "bundles.json",
+    "catalog.json",
+    "mcp_config.example.json",
+    "README.md",
+    "README.en.md",
+    "CATALOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test"
   },

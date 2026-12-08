@@ -8,6 +8,9 @@
 
 Pasang hanya MCP yang benar-benar dibutuhkan proyekmu per nama atau bundle, supaya RAM dan context window AI tetap ringan.
 
+**Bahasa Indonesia** · [English](README.en.md)
+
+[![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
 [![MCP Servers](https://img.shields.io/badge/MCP%20Servers-33-4285F4?style=flat-square)](CATALOG.md)
 [![Curated Bundles](https://img.shields.io/badge/Bundles-6-34A853?style=flat-square)](#curated-bundles)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
@@ -152,7 +155,8 @@ antigravity-mcp-starter-pack/
 ├─ package.json              # Metadata & entrypoint CLI (`ag-mcp`)
 ├─ .gitignore                # Proteksi agar file secret tidak pernah ter-commit
 ├─ LICENSE                   # Lisensi MIT
-└─ README.md                 # Panduan utama
+├─ README.md                 # Panduan utama (Bahasa Indonesia)
+└─ README.en.md              # Panduan utama (English)
 ```
 
 ## Kredit & Lisensi
