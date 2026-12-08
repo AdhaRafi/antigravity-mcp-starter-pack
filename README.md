@@ -94,9 +94,21 @@ npx github:AdhaRafi/antigravity-mcp-starter-pack install --bundle motion-video
 npx github:AdhaRafi/antigravity-mcp-starter-pack install-skill motion-graphics
 # (Atau per proyek ke .agents/skills dengan --skills-dir .agents/skills)
 
-# 3. Opsional (sangat disarankan jika render lewat Remotion React):
+# 3. Opsional untuk video animasi React (Remotion):
 npx skills add remotion-dev/skills
+
+# 4. Alternatif explainer HTML/GSAP/Three.js + export MP4 (plugin Antigravity):
+# Pasang `bang-motion` (https://github.com/bangtutorial/bang-motion)
 ```
+
+#### Contoh Prompt Siap Pakai (Tinggal Copas)
+
+- **Video Reels / TikTok Kinetic Typography & Bento Infographic (`9:16`):**
+  > *"Pakai `/motion-graphics` (atau `bang-motion`), bikin video vertikal `1080x1920` durasi 20 detik membahas 3 tips AI coding: scene pembuka kinetic typography, bento-grid infographic dengan angka animasi, safe-zone caption TikTok, lalu export MP4 `H.264 + yuv420p`."*
+- **Auto-Caption & Rapikan Klip Video (`ffmpeg-studio` + `ffmpeg`):**
+  > *"Potong bagian diam di `raw.mp4`, format jadi vertikal `9:16` buat TikTok/Reels, kasih auto-caption dinamis per kata, lalu export siap upload."*
+- **Figma ke Kode + Cek Aksesibilitas (`figma` + `21st` + `antislop` + `ui-ux-designer`):**
+  > *"Baca frame Figma ini, buat komponen React-nya, pastikan kontras teks lolos WCAG AA, lalu verifikasi tampilannya lewat Playwright."*
 
 ### Kategori MCP (`39` Server)
 
@@ -160,7 +172,16 @@ Selain MCP server, plugin berikut bisa langsung dicari dan dipasang lewat **Anti
 - **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
 - **Cloud, Backend & AI:** `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
 - **Riset & Sains *(opsional)*:** `scientific-literature`, `chemistry`, `genomics`, `structural-biology`, `science-overview`
-- **Community Skills:** `prompt-optimizer` *(YannJY02)*, `browser-harness` *([browser-use/browser-harness](https://github.com/browser-use/browser-harness))*
+- **Community Skills:**
+  - `bang-motion` *([bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion))* — motion graphic web/GSAP/Three.js & explainer export MP4
+  - `remotion-dev/skills` *([remotion-dev/skills](https://github.com/remotion-dev/skills))* — skill resmi video animasi React
+  - `@rmyndharis/antigravity-skills` *([rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills))* — 307 skill coding, arsitektur, UI/UX, DevOps & database *(ambil seperlunya via CLI karena tidak menyertakan skill video/motion)*:
+    ```bash
+    # Ambil paket coding harian atau skill UI/UX pilihan tanpa menggemukkan context:
+    npx @rmyndharis/antigravity-skills install --bundle core-dev --global
+    npx @rmyndharis/antigravity-skills install ui-ux-designer tailwind-design-system ui-visual-validator --global
+    ```
+  - `prompt-optimizer` *(YannJY02)*, `browser-harness` *([browser-use/browser-harness](https://github.com/browser-use/browser-harness))*
 
 ## Struktur Repository
 

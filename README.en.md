@@ -94,9 +94,21 @@ npx github:AdhaRafi/antigravity-mcp-starter-pack install --bundle motion-video
 npx github:AdhaRafi/antigravity-mcp-starter-pack install-skill motion-graphics
 # (Or install per workspace with --skills-dir .agents/skills)
 
-# 3. Optional (recommended when rendering React-based videos with Remotion):
+# 3. Optional for React/Remotion animated videos:
 npx skills add remotion-dev/skills
+
+# 4. Alternative HTML/GSAP/Three.js explainer + MP4 export:
+# Install `bang-motion` (https://github.com/bangtutorial/bang-motion)
 ```
+
+#### Copy-Paste Prompts
+
+- **9:16 Kinetic Typography & Bento Infographic (`9:16`):**
+  > *"Using `/motion-graphics` (or `bang-motion`), create a `1080x1920` 20s vertical video on 3 AI coding tips: kinetic typography hook, animated bento-grid infographic cards, TikTok safe-zone captions, and export as `H.264 + yuv420p` MP4."*
+- **Auto-Caption & Silence Trim (`ffmpeg-studio` + `ffmpeg`):**
+  > *"Remove silent pauses from `raw.mp4`, crop cleanly to `9:16` for TikTok/Reels, burn in word-highlighted captions, and export an upload-ready MP4."*
+- **Figma to React + Accessibility Audit (`figma` + `21st` + `antislop` + `ui-ux-designer`):**
+  > *"Inspect this Figma frame, build matching React components, verify WCAG AA color contrast, and capture a Playwright verification screenshot."*
 
 ### MCP Categories (`39` Servers)
 
@@ -160,7 +172,15 @@ Alongside MCP servers, you can install these directly from the **Antigravity Mar
 - **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
 - **Cloud, Backend & AI:** `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
 - **Research & Science *(optional)*:** `scientific-literature`, `chemistry`, `genomics`, `structural-biology`, `science-overview`
-- **Community Skills:** `prompt-optimizer` *(YannJY02)*, `browser-harness` *([browser-use/browser-harness](https://github.com/browser-use/browser-harness))*
+- **Community Skills:**
+  - `bang-motion` *([bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion))* — HTML/GSAP/Three.js motion graphics & explainer MP4 export
+  - `remotion-dev/skills` *([remotion-dev/skills](https://github.com/remotion-dev/skills))* — official React/Remotion video skills
+  - `@rmyndharis/antigravity-skills` *([rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills))* — 307 coding, architecture, UI/UX, DevOps & database skills *(install only what you need alongside this pack, as it does not include video/motion skills)*:
+    ```bash
+    npx @rmyndharis/antigravity-skills install --bundle core-dev --global
+    npx @rmyndharis/antigravity-skills install ui-ux-designer tailwind-design-system ui-visual-validator --global
+    ```
+  - `prompt-optimizer` *(YannJY02)*, `browser-harness` *([browser-use/browser-harness](https://github.com/browser-use/browser-harness))*
 
 ## Repository Structure
 
