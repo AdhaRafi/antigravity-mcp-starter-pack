@@ -158,6 +158,5 @@ antigravity-mcp-starter-pack/
 ## Kredit & Lisensi
 
 - Template, dokumentasi, dan CLI di repository ini berlisensi **[MIT](./LICENSE)**.
-- Struktur katalog & bundle terinspirasi dari [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills).
 - Seluruh MCP server, plugin, dan skill pihak ketiga tetap mengikuti hak cipta dan lisensi pembuat aslinya.
 - *Disclaimer:* Ini adalah starter pack komunitas/pribadi, bukan repository resmi Google.
