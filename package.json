@@ -1,0 +1,27 @@
+{
+  "name": "antigravity-mcp-starter-pack",
+  "version": "1.0.0",
+  "description": "Curated Antigravity MCP Servers, Plugins & Skills Starter Pack with targeted CLI installer",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "ag-mcp": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdhaRafi/antigravity-mcp-starter-pack.git"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "starter-pack"
+  ]
+}
