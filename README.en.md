@@ -178,7 +178,8 @@ Alongside MCP servers, you can install these directly from the **Antigravity Mar
   - `@rmyndharis/antigravity-skills` *([rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills))* — 307 coding, architecture, UI/UX, DevOps & database skills *(install only what you need alongside this pack, as it does not include video/motion skills)*:
     ```bash
     npx @rmyndharis/antigravity-skills install --bundle core-dev --global
-    npx @rmyndharis/antigravity-skills install ui-ux-designer tailwind-design-system ui-visual-validator --global
+    npx @rmyndharis/antigravity-skills install ui-ux-designer --global
+    npx @rmyndharis/antigravity-skills install tailwind-design-system --global
     ```
   - `prompt-optimizer` *(YannJY02)*, `browser-harness` *([browser-use/browser-harness](https://github.com/browser-use/browser-harness))*
 

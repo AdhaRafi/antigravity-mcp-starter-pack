@@ -177,9 +177,10 @@ Selain MCP server, plugin berikut bisa langsung dicari dan dipasang lewat **Anti
   - `remotion-dev/skills` *([remotion-dev/skills](https://github.com/remotion-dev/skills))* — skill resmi video animasi React
   - `@rmyndharis/antigravity-skills` *([rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills))* — 307 skill coding, arsitektur, UI/UX, DevOps & database *(ambil seperlunya via CLI karena tidak menyertakan skill video/motion)*:
     ```bash
-    # Ambil paket coding harian atau skill UI/UX pilihan tanpa menggemukkan context:
+    # Ambil paket coding harian atau 1 skill spesifik tanpa menggemukkan context:
     npx @rmyndharis/antigravity-skills install --bundle core-dev --global
-    npx @rmyndharis/antigravity-skills install ui-ux-designer tailwind-design-system ui-visual-validator --global
+    npx @rmyndharis/antigravity-skills install ui-ux-designer --global
+    npx @rmyndharis/antigravity-skills install tailwind-design-system --global
     ```
   - `prompt-optimizer` *(YannJY02)*, `browser-harness` *([browser-use/browser-harness](https://github.com/browser-use/browser-harness))*
 
