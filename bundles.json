@@ -40,6 +40,18 @@
         "fetch"
       ]
     },
+    "motion-video": {
+      "description": "Paket viral video animasi & motion graphic tanpa After Effects: auto-caption Reels/TikTok (FFmpeg Studio), potong klip (FFmpeg), animasi Lottie, infografis (mcp-motion), video block 21st, Three.js 3D, dan preview Playwright.",
+      "servers": [
+        "ffmpeg-studio",
+        "ffmpeg",
+        "lottie-creator",
+        "mcp-motion",
+        "21st",
+        "threejs",
+        "playwright"
+      ]
+    },
     "web-debug": {
       "description": "Paket testing, audit performa, dan riset web: Playwright, Chrome DevTools, Browser MCP, Fetch, dan DuckDuckGo.",
       "servers": [

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "categories": {
     "design-ui": "Desain, UI/UX & Frontend",
     "3d-game": "3D, Animasi & Game",
@@ -81,6 +81,42 @@
       "tags": ["3d", "webgl", "threejs", "r3f", "frontend"]
     },
     {
+      "id": "manim",
+      "category": "3d-game",
+      "transport": "stdio",
+      "needsKey": false,
+      "summary": "Render script Python Manim menjadi video animasi explainer 2D/3D dan diagram bergerak (.mp4).",
+      "install": "pip install manim mcp && clone https://github.com/abhiemj/manim-mcp-server",
+      "tags": ["animation", "manim", "video", "motion-graphics", "python", "explainer"]
+    },
+    {
+      "id": "mcp-motion",
+      "category": "3d-game",
+      "transport": "stdio",
+      "needsKey": false,
+      "summary": "Buat animasi edukasi & infografis gaya 3Blue1Brown berbasis scene-graph dengan live web viewer.",
+      "install": "npx -y @ahmeterdempmk/mcp-motion",
+      "tags": ["animation", "motion-graphics", "video", "infographic", "canvas"]
+    },
+    {
+      "id": "lottie-creator",
+      "category": "3d-game",
+      "transport": "stdio",
+      "needsKey": false,
+      "summary": "Kontrol resmi LottieFiles Creator untuk buat dan edit shape, layer, serta keyframe animasi vektor.",
+      "install": "npx -y @lottiefiles/creator-mcp",
+      "tags": ["animation", "lottie", "motion-graphics", "vector", "ui"]
+    },
+    {
+      "id": "lottiefiles",
+      "category": "3d-game",
+      "transport": "stdio",
+      "needsKey": false,
+      "summary": "Cari dan ambil aset animasi Lottie gratis langsung dari katalog LottieFiles untuk video atau web.",
+      "install": "npx -y mcp-server-lottiefiles",
+      "tags": ["animation", "lottie", "assets", "motion-graphics", "json"]
+    },
+    {
       "id": "flow",
       "category": "content-docs",
       "transport": "stdio",
@@ -88,6 +124,24 @@
       "summary": "Jalankan Google Flow lewat Chrome lokal untuk bikin karakter, gambar, klip video, narasi, dan gabung film.",
       "install": "Clone https://github.com/GTAI-1/flow-mcp && npm install && npm run build && npm run login",
       "tags": ["video", "ai-video", "google-flow", "content", "narration"]
+    },
+    {
+      "id": "ffmpeg-studio",
+      "category": "content-docs",
+      "transport": "stdio",
+      "needsKey": false,
+      "summary": "AI video editor FFmpeg: auto-caption Whisper, format 9:16 TikTok/Reels/Shorts, beat-sync, jump cuts, transisi, & export MP4.",
+      "install": "uvx ffmpeg-mcp-studio (butuh FFmpeg terpasang di PATH)",
+      "tags": ["video", "ffmpeg", "editing", "captions", "tiktok", "reels", "motion-graphics"]
+    },
+    {
+      "id": "ffmpeg",
+      "category": "content-docs",
+      "transport": "stdio",
+      "needsKey": false,
+      "summary": "Potong/gabung video, gambar ke video, hapus jeda sunyi, & konversi format dengan binary FFmpeg bawaan (tanpa install manual).",
+      "install": "npx -y ffmpeg-mcp-server (set FFMPEG_MCP_WORKSPACE)",
+      "tags": ["video", "ffmpeg", "editing", "audio", "convert"]
     },
     {
       "id": "youtube-transcript",

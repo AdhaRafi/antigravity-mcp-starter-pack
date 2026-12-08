@@ -4,15 +4,16 @@
 
 # Antigravity MCP & Skills Starter Pack
 
-**33 curated MCP servers, 6 targeted bundles, and recommended Plugins/Skills for Google Antigravity — with a zero-dependency CLI installer.**
+**39 curated MCP servers, 7 targeted bundles, and a Motion Graphics skill for Google Antigravity — with a zero-dependency CLI installer.**
 
 Install only the MCP servers your project actually needs by name or bundle so RAM usage and your AI context window stay lean.
 
 **English** · [Bahasa Indonesia](README.md)
 
 [![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
-[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-33-4285F4?style=flat-square)](CATALOG.md)
-[![Curated Bundles](https://img.shields.io/badge/Bundles-6-34A853?style=flat-square)](#curated-bundles)
+[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-39-4285F4?style=flat-square)](CATALOG.md)
+[![Curated Bundles](https://img.shields.io/badge/Bundles-7-34A853?style=flat-square)](#curated-bundles)
+[![Bundled Skills](https://img.shields.io/badge/Skills-motion--graphics-FF5A1F?style=flat-square)](#motion-graphics--animated-video)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-blue?style=flat-square)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-FBBC05?style=flat-square)](LICENSE)
@@ -29,15 +30,17 @@ Install only the MCP servers your project actually needs by name or bundle so RA
 
 ## Overview
 
-**Antigravity MCP & Skills Starter Pack** is a curated collection of **33 MCP servers** and **31+ Plugins/Skills** used in day-to-day workflows with **Google Antigravity** (also compatible with Claude Code, Cursor, Codex, and other standard MCP clients).
+**Antigravity MCP & Skills Starter Pack** is a curated collection of **39 MCP servers**, **7 bundles**, a **built-in `/motion-graphics` skill**, and **31+ Plugins/Skills** used in day-to-day workflows with **Google Antigravity** (also compatible with Claude Code, Cursor, Codex, and other standard MCP clients).
 
 What is included:
 - **Structured catalog (`CATALOG.md` & `catalog.json`)** — clear descriptions, transport modes, API key requirements, and install commands for every server.
-- **6 Curated Bundles (`bundles.json`)** — ready-to-use packs by workflow (*core coding, UI/Figma design, 3D/WebGL, video/documents, web debugging, and databases*).
-- **Zero-Dependency CLI (`bin/cli.js`)** — search servers, run environment diagnostics (`doctor`), and safely merge selected servers into `mcp_config.json` with automatic `.bak` backups.
+- **7 Curated Bundles (`bundles.json`)** — ready-to-use packs by workflow (*core coding, UI/Figma design, 3D/WebGL, AI video/documents, motion graphics & Reels/TikTok animation, web debugging, and databases*).
+- **Bundled Skill (`skills/motion-graphics/SKILL.md`)** — ready-to-use motion-craft guidelines for kinetic typography, dynamic word-highlighted captions, bento-grid infographics, and 3D explainer clips without opening After Effects or CapCut.
+- **Zero-Dependency CLI (`bin/cli.js`)** — search servers, run environment diagnostics (`doctor`), safely merge selected servers into `mcp_config.json` (`.bak` backups), and install skills via `install-skill`.
 
 Example workflows once configured:
 - *"Inspect this Figma frame, build matching React components, and check WCAG contrast"* → uses `figma`, `21st`, and `antislop`
+- *"Create a 9:16 kinetic typography & bento infographic video using `/motion-graphics`"* → uses `motion-graphics` skill + `motion-video` bundle (`ffmpeg-studio`, `lottie-creator`, `mcp-motion`) + `remotion-dev/skills`
 - *"Generate a character + video clips in Google Flow and assemble them into one video"* → uses `flow`
 - *"Check for memory leaks and run a Lighthouse audit on this local page"* → uses `chrome-devtools` and `playwright`
 - *"Explore a local SQLite schema and push changes to GitHub"* → uses `sqlite`, `git`, and `github`
@@ -75,20 +78,37 @@ Each bundle includes 3–7 focused servers so you can get productive right away 
 | `design-ui` | 5 | Designers & frontend dev: `figma`, `cursor-talk-to-figma`, `21st`, `antislop`, `playwright` |
 | `3d-creative` | 3 | 3D & WebGL creators: `blender`, `3dsmax`, `threejs` |
 | `content-video` | 5 | AI video & document tooling: `flow`, `youtube-transcript`, `docx`, `excel`, `fetch` |
+| `motion-video` | 7 | Animated videos & motion graphics without After Effects: `ffmpeg-studio`, `ffmpeg`, `lottie-creator`, `mcp-motion`, `21st`, `threejs`, `playwright` |
 | `web-debug` | 5 | Browser testing, audits & research: `playwright`, `chrome-devtools`, `browser-mcp`, `fetch`, `duckduckgo` |
 | `data-db` | 5 | Databases & spreadsheets: `sqlite`, `dbhub`, `excel`, `filesystem`, `time` |
 
-### MCP Categories (`33` Servers)
+### Motion Graphics & Animated Video
+
+Set up **kinetic typography, dynamic TikTok/Reels/Shorts captions, bento-grid infographics, and 2D/3D explainer animations** straight inside Antigravity without opening After Effects or CapCut:
+
+```bash
+# 1. Install the animation & video editing MCP bundle
+npx github:AdhaRafi/antigravity-mcp-starter-pack install --bundle motion-video
+
+# 2. Install the bundled /motion-graphics skill into ~/.gemini/config/skills
+npx github:AdhaRafi/antigravity-mcp-starter-pack install-skill motion-graphics
+# (Or install per workspace with --skills-dir .agents/skills)
+
+# 3. Optional (recommended when rendering React-based videos with Remotion):
+npx skills add remotion-dev/skills
+```
+
+### MCP Categories (`39` Servers)
 
 | Category | Count | Servers |
 | --- | :---: | --- |
 | `design-ui` — Design, UI/UX & Frontend | 5 | `21st`, `figma`, `cursor-talk-to-figma`, `figcraft`, `antislop` |
-| `3d-game` — 3D, Animation & Game Dev | 3 | `blender`, `3dsmax`, `threejs` |
-| `content-docs` — Content, Video & Documents | 4 | `flow`, `youtube-transcript`, `docx`, `excel` |
+| `3d-game` — 3D, Animation & Game Dev | 7 | `blender`, `3dsmax`, `threejs`, `manim`, `mcp-motion`, `lottie-creator`, `lottiefiles` |
+| `content-docs` — Content, Video & Documents | 6 | `flow`, `ffmpeg-studio`, `ffmpeg`, `youtube-transcript`, `docx`, `excel` |
 | `browser-research` — Browser, Scraping & Research | 9 | `playwright`, `puppeteer`, `browser-mcp`, `chrome-devtools`, `fetch`, `firecrawl`, `duckduckgo`, `arxiv`, `context7` |
 | `dev-cloud` — Coding, Database, Cloud & Utilities | 12 | `git`, `github`, `filesystem`, `sqlite`, `dbhub`, `replit`, `cloudflare`, `memory`, `sequential-thinking`, `time`, `omp`, `omp-worker` |
 
-Browse the full 33-server reference table in **[CATALOG.md](./CATALOG.md)**, or inspect the clean JSON template in **[mcp_config.example.json](./mcp_config.example.json)**.
+Browse the full 39-server reference table in **[CATALOG.md](./CATALOG.md)**, or inspect the clean JSON template in **[mcp_config.example.json](./mcp_config.example.json)**.
 
 ## CLI Reference
 
@@ -99,8 +119,10 @@ Run via `node bin/cli.js <command>` (or `npx github:AdhaRafi/antigravity-mcp-sta
 | `list` | List all MCP servers in the catalog | `-c, --category <id>` |
 | `search <query>` | Search servers by name, summary, or tag | — |
 | `bundles` | Show all curated starter bundles | — |
+| `skills` | List built-in agent skills in this repository | — |
 | `install [server...]` | Merge selected servers into `mcp_config.json` (auto `.bak` backup) | `-b, --bundle <name>`, `-f, --force`, `--dry-run`, `--config <path>` |
-| `doctor` | Check `node`, `npx`, `python`, `git`, and target `mcp_config.json` status | `--config <path>` |
+| `install-skill <name...>` | Copy bundled skills to your Antigravity skills folder | `-f, --force`, `--dry-run`, `--skills-dir <path>` |
+| `doctor` | Check `node`, `npx`, `python`, `uvx`, `git`, `ffmpeg`, and target config status | `--config <path>` |
 
 ### Usage Examples
 
@@ -134,7 +156,7 @@ node bin/cli.js install --bundle core-dev --config ./my-mcp-config.json
 
 Alongside MCP servers, you can install these directly from the **Antigravity Marketplace**:
 
-- **Design & Media:** `canva`, `meshy`, `ui-ux-pro-max`, `unslop`, `antislop`, `taste-skill`, `bang-motion`, `sprite-gen`, `figcraft`
+- **Design & Media:** `canva`, `meshy`, `ui-ux-pro-max`, `unslop`, `antislop`, `taste-skill`, `bang-motion`, `sprite-gen`, `figcraft`, `remotion-dev/skills` *(React/Remotion video animations: `npx skills add remotion-dev/skills`)*
 - **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
 - **Cloud, Backend & AI:** `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
 - **Research & Science *(optional)*:** `scientific-literature`, `chemistry`, `genomics`, `structural-biology`, `science-overview`
@@ -144,11 +166,12 @@ Alongside MCP servers, you can install these directly from the **Antigravity Mar
 
 ```text
 antigravity-mcp-starter-pack/
-├─ assets/banner.jpg         # README hero banner
-├─ bin/cli.js                # Zero-dependency CLI installer (`ag-mcp`)
-├─ tests/cli.test.js         # Automated tests using `node:test`
-├─ bundles.json              # 6 curated MCP bundles by workflow
-├─ catalog.json              # Metadata index for all 33 MCP servers
+├─ assets/banner.jpg                  # README hero banner
+├─ bin/cli.js                         # Zero-dependency CLI installer (`ag-mcp`)
+├─ skills/motion-graphics/SKILL.md    # Animated video & motion graphics agent skill
+├─ tests/cli.test.js                  # Automated tests using `node:test`
+├─ bundles.json                       # 7 curated MCP bundles by workflow
+├─ catalog.json                       # Metadata index for all 39 MCP servers
 ├─ CATALOG.md                # Full catalog reference
 ├─ mcp_config.example.json   # Clean single-source-of-truth config template
 ├─ SECURITY.md               # API key & token safety guide

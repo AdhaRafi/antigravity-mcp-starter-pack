@@ -1,6 +1,6 @@
 # Katalog Lengkap MCP Servers
 
-Daftar lengkap **33 MCP Server** yang tersedia di [`catalog.json`](./catalog.json) dan [`mcp_config.example.json`](./mcp_config.example.json), dikelompokkan per kategori.
+Daftar lengkap **39 MCP Server** yang tersedia di [`catalog.json`](./catalog.json) dan [`mcp_config.example.json`](./mcp_config.example.json), dikelompokkan per kategori.
 
 Gunakan CLI untuk memasang hanya server yang kamu butuhkan:
 
@@ -29,12 +29,18 @@ node bin/cli.js install --bundle core-dev
 | `blender` | stdio | Tidak | Kontrol Blender via Python, inspeksi scene, import aset, hingga generate model 3D. | `pip install mcp-for-blender` + add-on Blender |
 | `3dsmax` | stdio | Tidak | Buat objek, modifier, material, keyframe, dan export scene di Autodesk 3ds Max. | [BluntMan-420/MaxForge-MCP](https://github.com/BluntMan-420/MaxForge-MCP) |
 | `threejs` | stdio | Tidak | Inspeksi scene Three.js, shader, material, kamera, screenshot, dan konversi GLTF ke R3F. | `npx -y threejs-devtools-mcp` |
+| `manim` | stdio | Tidak | Render script Python Manim menjadi video animasi explainer 2D/3D dan diagram bergerak (`.mp4`). | `pip install manim mcp` + [abhiemj/manim-mcp-server](https://github.com/abhiemj/manim-mcp-server) |
+| `mcp-motion` | stdio | Tidak | Buat animasi edukasi & infografis gaya 3Blue1Brown berbasis scene-graph dengan live web viewer. | `npx -y @ahmeterdempmk/mcp-motion` |
+| `lottie-creator` | stdio | Tidak | Kontrol resmi LottieFiles Creator untuk buat dan edit shape, layer, serta keyframe animasi vektor. | `npx -y @lottiefiles/creator-mcp` |
+| `lottiefiles` | stdio | Tidak | Cari dan ambil aset animasi Lottie gratis langsung dari katalog LottieFiles untuk video atau web. | `npx -y mcp-server-lottiefiles` |
 
 ## 3. Konten, Video & Dokumen (`content-docs`)
 
 | ID | Transport | API Key | Kegunaan | Cara Install / Sumber |
 | --- | --- | --- | --- | --- |
 | `flow` | stdio | Tidak | Jalankan Google Flow lokal lewat Chrome untuk bikin karakter, gambar, klip video, narasi, caption, dan gabung film. | [GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp) |
+| `ffmpeg-studio` | stdio | Tidak | AI video editor FFmpeg: auto-caption Whisper, format 9:16 TikTok/Reels/Shorts, beat-sync, jump cuts, transisi, & export MP4. | `uvx ffmpeg-mcp-studio` ([yubraaj11/ffmpeg-mcp](https://github.com/yubraaj11/ffmpeg-mcp)) |
+| `ffmpeg` | stdio | Tidak | Potong/gabung video, gambar ke video, hapus jeda sunyi, & konversi format dengan binary FFmpeg bawaan. | `npx -y ffmpeg-mcp-server` (`FFMPEG_MCP_WORKSPACE`) |
 | `youtube-transcript` | stdio | Tidak | Ambil transkrip/subtitle video YouTube untuk diringkas atau dianalisis. | `npx -y @kimtaeyoon83/mcp-server-youtube-transcript` |
 | `docx` | stdio | Tidak | Baca, buat, edit paragraf, tabel, komentar, dan format dokumen Word (`.docx`). | `npx -y @knorq/docx-mcp-server` |
 | `excel` | stdio | Tidak | Baca, tulis, format sel, dan buat tabel di spreadsheet Excel (`.xlsx`). | `npx -y @negokaz/excel-mcp-server` |

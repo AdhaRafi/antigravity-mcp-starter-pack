@@ -4,15 +4,16 @@
 
 # Antigravity MCP & Skills Starter Pack
 
-**33 curated MCP Servers, 6 targeted bundles, dan panduan Plugin/Skills untuk Google Antigravity — lengkap dengan CLI installer zero-dependency.**
+**39 curated MCP Servers, 7 targeted bundles, dan skill Video Animasi untuk Google Antigravity — lengkap dengan CLI installer zero-dependency.**
 
 Pasang hanya MCP yang benar-benar dibutuhkan proyekmu per nama atau bundle, supaya RAM dan context window AI tetap ringan.
 
 **Bahasa Indonesia** · [English](README.en.md)
 
 [![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
-[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-33-4285F4?style=flat-square)](CATALOG.md)
-[![Curated Bundles](https://img.shields.io/badge/Bundles-6-34A853?style=flat-square)](#curated-bundles)
+[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-39-4285F4?style=flat-square)](CATALOG.md)
+[![Curated Bundles](https://img.shields.io/badge/Bundles-7-34A853?style=flat-square)](#curated-bundles)
+[![Bundled Skills](https://img.shields.io/badge/Skills-motion--graphics-FF5A1F?style=flat-square)](#motion-graphics--video-animasi)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-blue?style=flat-square)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-FBBC05?style=flat-square)](LICENSE)
@@ -29,15 +30,17 @@ Pasang hanya MCP yang benar-benar dibutuhkan proyekmu per nama atau bundle, supa
 
 ## Overview
 
-**Antigravity MCP & Skills Starter Pack** adalah katalog kurasi **33 MCP Server** dan **31+ Plugin/Skills** yang dipakai sehari-hari di **Google Antigravity** (kompatibel juga untuk Claude Code, Cursor, Codex, dan MCP client standar lainnya).
+**Antigravity MCP & Skills Starter Pack** adalah katalog kurasi **39 MCP Server**, **7 Bundles**, **Bundled Skill (`/motion-graphics`)**, dan **31+ Plugin/Skills** yang dipakai sehari-hari di **Google Antigravity** (kompatibel juga untuk Claude Code, Cursor, Codex, dan MCP client standar lainnya).
 
 Repo ini menyediakan:
 - **Katalog terstruktur (`CATALOG.md` & `catalog.json`)** — penjelasan fungsi tiap MCP dalam Bahasa Indonesia biar pemula langsung paham kegunaannya.
-- **6 Curated Bundles (`bundles.json`)** — paket siap pakai per kebutuhan (*ngoding, desain UI/Figma, 3D, konten video, debugging web, dan database*).
-- **CLI Installer (`bin/cli.js`)** — cari, cek lingkungan (`doctor`), dan tambahkan server terpilih ke `mcp_config.json` secara aman dengan backup otomatis `.bak` tanpa perlu meng-copy JSON manual.
+- **7 Curated Bundles (`bundles.json`)** — paket siap pakai per kebutuhan (*ngoding, desain UI/Figma, 3D, konten video, motion graphic viral, debugging web, dan database*).
+- **Bundled Skill (`skills/motion-graphics/SKILL.md`)** — panduan workflow & aturan motion craft untuk bikin video animasi, kinetic typography, caption dinamis per kata, dan infografis bento-grid langsung dari AI agent tanpa After Effects/CapCut.
+- **CLI Installer (`bin/cli.js`)** — cari, cek lingkungan (`doctor`), install MCP per nama/bundle ke `mcp_config.json` (backup otomatis `.bak`), serta install skill via `install-skill`.
 
-Contoh alur kerja setelah MCP terpasang:
+Contoh alur kerja setelah MCP & Skill terpasang:
 - *"Baca desain Figma ini dan ubah ke komponen React + cek kontras warnanya"* → memakai `figma`, `21st`, dan `antislop`
+- *"Bikin video animasi motion graphic 9:16 pakai `/motion-graphics` dengan caption dinamis dan infografis bento"* → memakai `motion-graphics` skill + bundle `motion-video` (`ffmpeg-studio`, `lottie-creator`, `mcp-motion`) + `remotion-dev/skills`
 - *"Bikin karakter + klip video dari Google Flow lalu gabung jadi 1 film"* → memakai `flow`
 - *"Cek memory leak dan Lighthouse score halaman lokal ini"* → memakai `chrome-devtools` dan `playwright`
 - *"Eksplorasi skema SQLite lokal lalu commit perubahan ke GitHub"* → memakai `sqlite`, `git`, dan `github`
@@ -75,20 +78,37 @@ Bundle berisi 3–7 server pilihan agar kamu langsung produktif tanpa bikin agen
 | `design-ui` | 5 | Desainer & frontend: `figma`, `cursor-talk-to-figma`, `21st`, `antislop`, `playwright` |
 | `3d-creative` | 3 | Kreator 3D & WebGL: `blender`, `3dsmax`, `threejs` |
 | `content-video` | 5 | Video AI & dokumen: `flow`, `youtube-transcript`, `docx`, `excel`, `fetch` |
+| `motion-video` | 7 | Video animasi & motion graphic tanpa After Effects: `ffmpeg-studio`, `ffmpeg`, `lottie-creator`, `mcp-motion`, `21st`, `threejs`, `playwright` |
 | `web-debug` | 5 | Testing, audit, & riset web: `playwright`, `chrome-devtools`, `browser-mcp`, `fetch`, `duckduckgo` |
 | `data-db` | 5 | Database & spreadsheet: `sqlite`, `dbhub`, `excel`, `filesystem`, `time` |
 
-### Kategori MCP (`33` Server)
+### Motion Graphics & Video Animasi
+
+Khusus buat bikin video **kinetic typography, dynamic captions (TikTok/Reels/Shorts), bento-grid infographic, dan explainer 2D/3D** langsung dari Antigravity tanpa After Effects/CapCut:
+
+```bash
+# 1. Pasang bundle MCP animasi & editing video
+npx github:AdhaRafi/antigravity-mcp-starter-pack install --bundle motion-video
+
+# 2. Pasang skill /motion-graphics dari repo ini ke global skills (~/.gemini/config/skills)
+npx github:AdhaRafi/antigravity-mcp-starter-pack install-skill motion-graphics
+# (Atau per proyek ke .agents/skills dengan --skills-dir .agents/skills)
+
+# 3. Opsional (sangat disarankan jika render lewat Remotion React):
+npx skills add remotion-dev/skills
+```
+
+### Kategori MCP (`39` Server)
 
 | Kategori | Jumlah | Contoh Server |
 | --- | :---: | --- |
 | `design-ui` — Desain, UI/UX & Frontend | 5 | `21st`, `figma`, `cursor-talk-to-figma`, `figcraft`, `antislop` |
-| `3d-game` — 3D, Animasi & Game | 3 | `blender`, `3dsmax`, `threejs` |
-| `content-docs` — Konten, Video & Dokumen | 4 | `flow`, `youtube-transcript`, `docx`, `excel` |
+| `3d-game` — 3D, Animasi & Game | 7 | `blender`, `3dsmax`, `threejs`, `manim`, `mcp-motion`, `lottie-creator`, `lottiefiles` |
+| `content-docs` — Konten, Video & Dokumen | 6 | `flow`, `ffmpeg-studio`, `ffmpeg`, `youtube-transcript`, `docx`, `excel` |
 | `browser-research` — Browser, Scraping & Riset | 9 | `playwright`, `puppeteer`, `browser-mcp`, `chrome-devtools`, `fetch`, `firecrawl`, `duckduckgo`, `arxiv`, `context7` |
 | `dev-cloud` — Coding, Database, Cloud & Utilitas | 12 | `git`, `github`, `filesystem`, `sqlite`, `dbhub`, `replit`, `cloudflare`, `memory`, `sequential-thinking`, `time`, `omp`, `omp-worker` |
 
-Lihat tabel lengkap penjelasan & cara install semua 33 server di **[CATALOG.md](./CATALOG.md)**, atau lihat template JSON mentahnya di **[mcp_config.example.json](./mcp_config.example.json)**.
+Lihat tabel lengkap penjelasan & cara install semua 39 server di **[CATALOG.md](./CATALOG.md)**, atau lihat template JSON mentahnya di **[mcp_config.example.json](./mcp_config.example.json)**.
 
 ## CLI Reference
 
@@ -99,8 +119,10 @@ Jalankan lewat `node bin/cli.js <command>` (atau `npx github:AdhaRafi/antigravit
 | `list` | Tampilkan semua MCP server di katalog | `-c, --category <id>` |
 | `search <query>` | Cari MCP berdasarkan nama, fungsi, atau tag | — |
 | `bundles` | Tampilkan semua paket bundle kurasi | — |
+| `skills` | Tampilkan daftar skill bawaan di repo ini | — |
 | `install [server...]` | Gabungkan MCP terpilih ke `mcp_config.json` (otomatis backup `.bak`) | `-b, --bundle <name>`, `-f, --force`, `--dry-run`, `--config <path>` |
-| `doctor` | Cek versi `node`, `npx`, `python`, `git`, dan status file `mcp_config.json` | `--config <path>` |
+| `install-skill <name...>` | Salin skill dari repo ini ke folder skills Antigravity | `-f, --force`, `--dry-run`, `--skills-dir <path>` |
+| `doctor` | Cek versi `node`, `npx`, `python`, `uvx`, `git`, `ffmpeg`, dan status config | `--config <path>` |
 
 ### Contoh Pemakaian
 
@@ -134,7 +156,7 @@ node bin/cli.js install --bundle core-dev --config ./my-mcp-config.json
 
 Selain MCP server, plugin berikut bisa langsung dicari dan dipasang lewat **Antigravity Marketplace**:
 
-- **Desain & Media:** `canva`, `meshy`, `ui-ux-pro-max`, `unslop`, `antislop`, `taste-skill`, `bang-motion`, `sprite-gen`, `figcraft`
+- **Desain & Media:** `canva`, `meshy`, `ui-ux-pro-max`, `unslop`, `antislop`, `taste-skill`, `bang-motion`, `sprite-gen`, `figcraft`, `remotion-dev/skills` *(video animasi via React/Remotion: `npx skills add remotion-dev/skills`)*
 - **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
 - **Cloud, Backend & AI:** `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
 - **Riset & Sains *(opsional)*:** `scientific-literature`, `chemistry`, `genomics`, `structural-biology`, `science-overview`
@@ -144,11 +166,12 @@ Selain MCP server, plugin berikut bisa langsung dicari dan dipasang lewat **Anti
 
 ```text
 antigravity-mcp-starter-pack/
-├─ assets/banner.jpg         # Hero banner README
-├─ bin/cli.js                # CLI installer zero-dependency (`ag-mcp`)
-├─ tests/cli.test.js         # Test otomatis berbasis `node:test`
-├─ bundles.json              # 6 paket kurasi MCP per kebutuhan
-├─ catalog.json              # Indeks metadata 33 MCP server
+├─ assets/banner.jpg                  # Hero banner README
+├─ bin/cli.js                         # CLI installer zero-dependency (`ag-mcp`)
+├─ skills/motion-graphics/SKILL.md    # Skill workflow video animasi & motion graphics
+├─ tests/cli.test.js                  # Test otomatis berbasis `node:test`
+├─ bundles.json                       # 7 paket kurasi MCP per kebutuhan
+├─ catalog.json                       # Indeks metadata 39 MCP server
 ├─ CATALOG.md                # Dokumentasi lengkap seluruh MCP server
 ├─ mcp_config.example.json   # Single source of truth template config bersih
 ├─ SECURITY.md               # Panduan keamanan API key & token
