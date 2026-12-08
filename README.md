@@ -1,4 +1,14 @@
-# Antigravity MCP & Skills Starter Pack
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Google Antigravity MCP & Skills Starter Pack" width="760" />
+</p>
+
+<h1 align="center">Antigravity MCP & Skills Starter Pack</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MCP%20Servers-33-4285F4?style=for-the-badge" alt="33 MCP Servers" />
+  <img src="https://img.shields.io/badge/Plugins%20%26%20Skills-31%2B-34A853?style=for-the-badge" alt="31+ Plugins & Skills" />
+  <img src="https://img.shields.io/badge/License-MIT-FBBC05?style=for-the-badge" alt="MIT License" />
+</p>
 
 Kumpulan kurasi **MCP (Model Context Protocol) Servers**, **Plugins**, dan **Skills** yang aku pakai sehari-hari di **Antigravity** (dan kompatibel juga untuk Claude Code, Cursor, Codex, atau MCP client lainnya).
 
