@@ -13,7 +13,7 @@ Pasang hanya MCP yang benar-benar dibutuhkan proyekmu per nama atau bundle, supa
 [![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
 [![MCP Servers](https://img.shields.io/badge/MCP%20Servers-39-4285F4?style=flat-square)](CATALOG.md)
 [![Curated Bundles](https://img.shields.io/badge/Bundles-7-34A853?style=flat-square)](#curated-bundles)
-[![Bundled Skills](https://img.shields.io/badge/Skills-motion--graphics-FF5A1F?style=flat-square)](#motion-graphics--video-animasi)
+[![Bundled Skills](https://img.shields.io/badge/Bundled%20Skills-2-FF5A1F?style=flat-square)](#struktur-repository)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-blue?style=flat-square)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-FBBC05?style=flat-square)](LICENSE)
@@ -30,16 +30,19 @@ Pasang hanya MCP yang benar-benar dibutuhkan proyekmu per nama atau bundle, supa
 
 ## Overview
 
-**Antigravity MCP & Skills Starter Pack** adalah katalog kurasi **39 MCP Server**, **7 Bundles**, **Bundled Skill (`/motion-graphics`)**, dan **31+ Plugin/Skills** yang dipakai sehari-hari di **Google Antigravity** (kompatibel juga untuk Claude Code, Cursor, Codex, dan MCP client standar lainnya).
+**Antigravity MCP & Skills Starter Pack** adalah katalog kurasi **39 MCP Server**, **7 Bundles**, **2 Bundled Skills (`/motion-graphics` & `/image-first-ui`)**, dan **31+ Plugin/Skills** yang dipakai sehari-hari di **Google Antigravity** (kompatibel juga untuk Claude Code, Cursor, Codex, dan MCP client standar lainnya).
 
 Repo ini menyediakan:
 - **Katalog terstruktur (`CATALOG.md` & `catalog.json`)** — penjelasan fungsi tiap MCP dalam Bahasa Indonesia biar pemula langsung paham kegunaannya.
 - **7 Curated Bundles (`bundles.json`)** — paket siap pakai per kebutuhan (*ngoding, desain UI/Figma, 3D, konten video, motion graphic viral, debugging web, dan database*).
-- **Bundled Skill (`skills/motion-graphics/SKILL.md`)** — panduan workflow & aturan motion craft untuk bikin video animasi, kinetic typography, caption dinamis per kata, dan infografis bento-grid langsung dari AI agent tanpa After Effects/CapCut.
+- **2 Bundled Skills:**
+  - `skills/motion-graphics/SKILL.md` (`/motion-graphics`) — panduan workflow & aturan motion craft untuk bikin video animasi, kinetic typography, caption dinamis per kata, dan infografis bento-grid langsung dari AI agent tanpa After Effects/CapCut.
+  - `skills/image-first-ui/SKILL.md` (`/image-first-ui`) — pola workflow UI *image-first* (tentukan arah visual → generate/kunci gambar UI → implementasi kode nyata 1:1 → screenshot & perbaiki selisih visual) secara gratis tanpa MCP berbayar.
 - **CLI Installer (`bin/cli.js`)** — cari, cek lingkungan (`doctor`), install MCP per nama/bundle ke `mcp_config.json` (backup otomatis `.bak`), serta install skill via `install-skill`.
 
 Contoh alur kerja setelah MCP & Skill terpasang:
 - *"Baca desain Figma ini dan ubah ke komponen React + cek kontras warnanya"* → memakai `figma`, `21st`, dan `antislop`
+- *"Bikin UI dashboard dulu dalam bentuk gambar target lalu implementasi 1:1 dan cek screenshot"* → memakai `/image-first-ui` + `playwright` + `antislop`
 - *"Bikin video animasi motion graphic 9:16 pakai `/motion-graphics` dengan caption dinamis dan infografis bento"* → memakai `motion-graphics` skill + bundle `motion-video` (`ffmpeg-studio`, `lottie-creator`, `mcp-motion`) + `remotion-dev/skills`
 - *"Bikin karakter + klip video dari Google Flow lalu gabung jadi 1 film"* → memakai `flow`
 - *"Cek memory leak dan Lighthouse score halaman lokal ini"* → memakai `chrome-devtools` dan `playwright`
@@ -172,7 +175,9 @@ Selain MCP server, plugin berikut bisa langsung dicari dan dipasang lewat **Anti
 - **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
 - **Cloud, Backend & AI:** `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
 - **Riset & Sains *(opsional)*:** `scientific-literature`, `chemistry`, `genomics`, `structural-biology`, `science-overview`
-- **Community Skills:**
+- **Community Skills & Accelerator Plugins:**
+  - `agy-fast` *([INK-Q/agy-fast](https://github.com/INK-Q/agy-fast))* — plugin akselerator lokal Antigravity (MIT) untuk memangkas jumlah turn LLM, latensi, dan kuota token via batch search/outline/edits/checks (`npx -y agy-fast install`)
+  - `uizze/uizze` *([uizze/uizze](https://github.com/uizze/uizze))* — skill UI/UX open-source gratis (`npx skills@latest add uizze/uizze`); server MCP host-nya berbayar, sedangkan skill dan bundled `/image-first-ui` berjalan gratis secara lokal
   - `bang-motion` *([bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion))* — motion graphic web/GSAP/Three.js & explainer export MP4
   - `remotion-dev/skills` *([remotion-dev/skills](https://github.com/remotion-dev/skills))* — skill resmi video animasi React
   - `@rmyndharis/antigravity-skills` *([rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills))* — 307 skill coding, arsitektur, UI/UX, DevOps & database *(ambil seperlunya via CLI karena tidak menyertakan skill video/motion)*:
@@ -191,6 +196,7 @@ antigravity-mcp-starter-pack/
 ├─ assets/banner.jpg                  # Hero banner README
 ├─ bin/cli.js                         # CLI installer zero-dependency (`ag-mcp`)
 ├─ skills/motion-graphics/SKILL.md    # Skill workflow video animasi & motion graphics
+├─ skills/image-first-ui/SKILL.md     # Skill workflow image-first UI (gratis lokal)
 ├─ tests/cli.test.js                  # Test otomatis berbasis `node:test`
 ├─ bundles.json                       # 7 paket kurasi MCP per kebutuhan
 ├─ catalog.json                       # Indeks metadata 39 MCP server

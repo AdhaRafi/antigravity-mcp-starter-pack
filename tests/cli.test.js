@@ -53,13 +53,14 @@ test("list, search, bundles, skills, and doctor succeed", () => {
   const skillsRes = runCli("skills");
   assert.equal(skillsRes.status, 0);
   assert.match(skillsRes.stdout, /motion-graphics/);
+  assert.match(skillsRes.stdout, /image-first-ui/);
   assert.match(skillsRes.stdout, /without opening After Effects or CapCut/);
 
   const docRes = runCli("doctor");
   assert.equal(docRes.status, 0);
   assert.match(docRes.stdout, /Catalog servers: 39/);
   assert.match(docRes.stdout, /Curated bundles: 7/);
-  assert.match(docRes.stdout, /Bundled skills:\s+1/);
+  assert.match(docRes.stdout, /Bundled skills:\s+2/);
 });
 
 test("install supports dry-run, merge without clobbering existing secrets, backup, and corrupt JSON guard", () => {
@@ -124,6 +125,10 @@ test("install-skill supports dry-run, copy, skip-existing, force, and invalid na
     const forced = runCli("install-skill", "motion-graphics", "--force", "--skills-dir", tmp);
     assert.equal(forced.status, 0);
     assert.match(fs.readFileSync(skillMd, "utf8"), /name: motion-graphics/);
+
+    const uiRes = runCli("install-skill", "image-first-ui", "--skills-dir", tmp);
+    assert.equal(uiRes.status, 0);
+    assert.equal(fs.existsSync(path.join(tmp, "image-first-ui", "SKILL.md")), true);
 
     const traversal = runCli("install-skill", "../evil", "--skills-dir", tmp);
     assert.notEqual(traversal.status, 0);
