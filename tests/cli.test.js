@@ -54,13 +54,16 @@ test("list, search, bundles, skills, and doctor succeed", () => {
   assert.equal(skillsRes.status, 0);
   assert.match(skillsRes.stdout, /motion-graphics/);
   assert.match(skillsRes.stdout, /image-first-ui/);
+  assert.match(skillsRes.stdout, /playwright-cli/);
+  assert.match(skillsRes.stdout, /context7-mcp/);
+  assert.match(skillsRes.stdout, /frontend-developer/);
   assert.match(skillsRes.stdout, /without opening After Effects or CapCut/);
 
   const docRes = runCli("doctor");
   assert.equal(docRes.status, 0);
   assert.match(docRes.stdout, /Catalog servers: 39/);
   assert.match(docRes.stdout, /Curated bundles: 7/);
-  assert.match(docRes.stdout, /Bundled skills:\s+2/);
+  assert.match(docRes.stdout, /Bundled skills:\s+13/);
 });
 
 test("install supports dry-run, merge without clobbering existing secrets, backup, and corrupt JSON guard", () => {
@@ -126,9 +129,11 @@ test("install-skill supports dry-run, copy, skip-existing, force, and invalid na
     assert.equal(forced.status, 0);
     assert.match(fs.readFileSync(skillMd, "utf8"), /name: motion-graphics/);
 
-    const uiRes = runCli("install-skill", "image-first-ui", "--skills-dir", tmp);
+    const uiRes = runCli("install-skill", "image-first-ui", "playwright-cli", "--skills-dir", tmp);
     assert.equal(uiRes.status, 0);
     assert.equal(fs.existsSync(path.join(tmp, "image-first-ui", "SKILL.md")), true);
+    assert.equal(fs.existsSync(path.join(tmp, "playwright-cli", "SKILL.md")), true);
+    assert.equal(fs.existsSync(path.join(tmp, "playwright-cli", "references", "tracing.md")), true);
 
     const traversal = runCli("install-skill", "../evil", "--skills-dir", tmp);
     assert.notEqual(traversal.status, 0);

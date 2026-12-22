@@ -4,16 +4,16 @@
 
 # Antigravity MCP & Skills Starter Pack
 
-**39 curated MCP servers, 7 targeted bundles, and a Motion Graphics skill for Google Antigravity — with a zero-dependency CLI installer.**
+**39 curated MCP servers, 7 targeted bundles, and 13 bundled skills for Google Antigravity — with a zero-dependency CLI installer.**
 
-Install only the MCP servers your project actually needs by name or bundle so RAM usage and your AI context window stay lean.
+Install only the MCP servers and skills your project actually needs by name or bundle so RAM usage and your AI context window stay lean.
 
 **English** · [Bahasa Indonesia](README.md)
 
 [![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
 [![MCP Servers](https://img.shields.io/badge/MCP%20Servers-39-4285F4?style=flat-square)](CATALOG.md)
 [![Curated Bundles](https://img.shields.io/badge/Bundles-7-34A853?style=flat-square)](#curated-bundles)
-[![Bundled Skills](https://img.shields.io/badge/Bundled%20Skills-2-FF5A1F?style=flat-square)](#repository-structure)
+[![Bundled Skills](https://img.shields.io/badge/Bundled%20Skills-13-FF5A1F?style=flat-square)](#repository-structure)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-blue?style=flat-square)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-FBBC05?style=flat-square)](LICENSE)
@@ -30,14 +30,16 @@ Install only the MCP servers your project actually needs by name or bundle so RA
 
 ## Overview
 
-**Antigravity MCP & Skills Starter Pack** is a curated collection of **39 MCP servers**, **7 bundles**, **2 built-in skills (`/motion-graphics` & `/image-first-ui`)**, and **31+ Plugins/Skills** used in day-to-day workflows with **Google Antigravity** (also compatible with Claude Code, Cursor, Codex, and other standard MCP clients).
+**Antigravity MCP & Skills Starter Pack** is a curated collection of **39 MCP servers**, **7 bundles**, **13 built-in skills**, and **30+ Plugins/Skills** used in day-to-day workflows with **Google Antigravity** (also compatible with Claude Code, Cursor, Codex, and other standard MCP clients).
 
 What is included:
 - **Structured catalog (`CATALOG.md` & `catalog.json`)** — clear descriptions, transport modes, API key requirements, and install commands for every server.
 - **7 Curated Bundles (`bundles.json`)** — ready-to-use packs by workflow (*core coding, UI/Figma design, 3D/WebGL, AI video/documents, motion graphics & Reels/TikTok animation, web debugging, and databases*).
-- **2 Bundled Skills:**
-  - `skills/motion-graphics/SKILL.md` (`/motion-graphics`) — ready-to-use motion-craft guidelines for kinetic typography, dynamic word-highlighted captions, bento-grid infographics, and 3D explainer clips without opening After Effects or CapCut.
-  - `skills/image-first-ui/SKILL.md` (`/image-first-ui`) — image-first UI workflow (set direction → generate/lock straight-on target UI image → implement 1:1 with real code → screenshot & fix visual diffs) locally with zero paid MCP dependencies.
+- **13 Bundled Skills (`skills/`):**
+  - **UI/UX & Frontend:** `frontend-developer`, `ui-ux-designer`, `tailwind-design-system`, `image-first-ui`, `ui-visual-validator`
+  - **Coding, Git & Review:** `debugger`, `code-review-excellence`, `git-advanced-workflows`
+  - **Docs & Browser CLI:** `context7-mcp`, `context7-cli`, `find-docs` *(from `upstash/context7`)*, `playwright-cli` *(from `microsoft/playwright-cli`)*
+  - **Video & Motion:** `motion-graphics` (`/motion-graphics`) — motion-craft guidelines for kinetic typography, dynamic word-highlighted captions, bento-grid infographics, and 3D explainer clips without After Effects or CapCut.
 - **Zero-Dependency CLI (`bin/cli.js`)** — search servers, run environment diagnostics (`doctor`), safely merge selected servers into `mcp_config.json` (`.bak` backups), and install skills via `install-skill`.
 
 Example workflows once configured:
@@ -172,10 +174,12 @@ node bin/cli.js install --bundle core-dev --config ./my-mcp-config.json
 Alongside MCP servers, you can install these directly from the **Antigravity Marketplace**:
 
 - **Design & Media:** `canva`, `meshy`, `ui-ux-pro-max`, `unslop`, `antislop`, `taste-skill`, `bang-motion`, `sprite-gen`, `figcraft`, `remotion-dev/skills` *(React/Remotion video animations: `npx skills add remotion-dev/skills`)*
-- **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
-- **Cloud, Backend & AI:** `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
+- **Coding & Workflow:** `vibe-coding-workflow`, `ponytail`, `ecc` *([affaan-m/ecc](https://github.com/affaan-m/ecc) — 10 backend, API, security & verification skills)*, `modern-web-guidance-plugin`, `chrome-devtools-plugin`, `flutter`, `android-cli-plugin`, `zapier`
+- **Cloud, Docs & AI:** `context7` *(official Upstash Context7 Marketplace plugin)*, `vercel-plugin`, `supabase`, `firebase`, `cloudflare`, `cloudflare-security-audit`, `railway`, `gemini-api`, `google-antigravity-sdk`, `data-agent-kit-plugin`, `google_maps_platform`
 - **Research & Science *(optional)*:** `scientific-literature`, `chemistry`, `genomics`, `structural-biology`, `science-overview`
 - **Community Skills & Accelerator Plugins:**
+  - `microsoft/playwright-cli` *([microsoft/playwright-cli](https://github.com/microsoft/playwright-cli))* — token-efficient CLI browser automation (`npm i -g @playwright/cli@latest`, skill bundled in `skills/playwright-cli/`)
+  - `upstash/context7` *([upstash/context7](https://github.com/upstash/context7))* — up-to-date library docs lookup (`context7-mcp`, `context7-cli`, `find-docs` bundled in `skills/`)
   - `agy-fast` *([INK-Q/agy-fast](https://github.com/INK-Q/agy-fast))* — local Antigravity MCP accelerator plugin (MIT) cutting LLM turns, latency, and token quota via batched search/outline/edits/checks (`npx -y agy-fast install`)
   - `uizze/uizze` *([uizze/uizze](https://github.com/uizze/uizze))* — free open-source UI/UX skills (`npx skills@latest add uizze/uizze`); hosted MCP requires a paid plan, while skills and bundled `/image-first-ui` run free locally
   - `bang-motion` *([bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion))* — HTML/GSAP/Three.js motion graphics & explainer MP4 export
@@ -194,8 +198,7 @@ Alongside MCP servers, you can install these directly from the **Antigravity Mar
 antigravity-mcp-starter-pack/
 ├─ assets/banner.jpg                  # README hero banner
 ├─ bin/cli.js                         # Zero-dependency CLI installer (`ag-mcp`)
-├─ skills/motion-graphics/SKILL.md    # Animated video & motion graphics agent skill
-├─ skills/image-first-ui/SKILL.md     # Image-first UI workflow skill (free local)
+├─ skills/                            # 13 bundled agent skills (UI/UX, coding, docs, browser CLI, motion)
 ├─ tests/cli.test.js                  # Automated tests using `node:test`
 ├─ bundles.json                       # 7 curated MCP bundles by workflow
 ├─ catalog.json                       # Metadata index for all 39 MCP servers
