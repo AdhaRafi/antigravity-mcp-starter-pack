@@ -86,7 +86,13 @@
     },
     "figcraft": {
       "command": "<PATH_TO_FIGCRAFT_CLI>",
-      "args": ["mcp"]
+      "args": [
+        "mcp",
+        "--automation-read-root",
+        "<PATH_TO_FIGCRAFT_AGENT_FOLDER>",
+        "--automation-write-root",
+        "<PATH_TO_FIGCRAFT_AGENT_FOLDER>"
+      ]
     },
     "figma": {
       "command": "npx",
