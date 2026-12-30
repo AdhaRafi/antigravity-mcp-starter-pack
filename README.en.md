@@ -4,14 +4,14 @@
 
 # Antigravity MCP & Skills Starter Pack
 
-**39 curated MCP servers, 7 targeted bundles, and 13 bundled skills for Google Antigravity — with a zero-dependency CLI installer.**
+**40 curated MCP servers, 7 targeted bundles, and 13 bundled skills for Google Antigravity — with a zero-dependency CLI installer.**
 
 Install only the MCP servers and skills your project actually needs by name or bundle so RAM usage and your AI context window stay lean.
 
 **English** · [Bahasa Indonesia](README.md)
 
 [![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
-[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-39-4285F4?style=flat-square)](CATALOG.md)
+[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-40-4285F4?style=flat-square)](CATALOG.md)
 [![Curated Bundles](https://img.shields.io/badge/Bundles-7-34A853?style=flat-square)](#curated-bundles)
 [![Bundled Skills](https://img.shields.io/badge/Bundled%20Skills-13-FF5A1F?style=flat-square)](#repository-structure)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
@@ -30,7 +30,7 @@ Install only the MCP servers and skills your project actually needs by name or b
 
 ## Overview
 
-**Antigravity MCP & Skills Starter Pack** is a curated collection of **39 MCP servers**, **7 bundles**, **13 built-in skills**, and **30+ Plugins/Skills** used in day-to-day workflows with **Google Antigravity** (also compatible with Claude Code, Cursor, Codex, and other standard MCP clients).
+**Antigravity MCP & Skills Starter Pack** is a curated collection of **40 MCP servers**, **7 bundles**, **13 built-in skills**, and **30+ Plugins/Skills** used in day-to-day workflows with **Google Antigravity** (also compatible with Claude Code, Cursor, Codex, and other standard MCP clients).
 
 What is included:
 - **Structured catalog (`CATALOG.md` & `catalog.json`)** — clear descriptions, transport modes, API key requirements, and install commands for every server.
@@ -115,17 +115,17 @@ npx skills add remotion-dev/skills
 - **Figma to React + Accessibility Audit (`figma` + `21st` + `antislop` + `ui-ux-designer`):**
   > *"Inspect this Figma frame, build matching React components, verify WCAG AA color contrast, and capture a Playwright verification screenshot."*
 
-### MCP Categories (`39` Servers)
+### MCP Categories (`40` Servers)
 
 | Category | Count | Servers |
 | --- | :---: | --- |
 | `design-ui` — Design, UI/UX & Frontend | 5 | `21st`, `figma`, `cursor-talk-to-figma`, `figcraft`, `antislop` |
 | `3d-game` — 3D, Animation & Game Dev | 7 | `blender`, `3dsmax`, `threejs`, `manim`, `mcp-motion`, `lottie-creator`, `lottiefiles` |
 | `content-docs` — Content, Video & Documents | 6 | `flow`, `ffmpeg-studio`, `ffmpeg`, `youtube-transcript`, `docx`, `excel` |
-| `browser-research` — Browser, Scraping & Research | 9 | `playwright`, `puppeteer`, `browser-mcp`, `chrome-devtools`, `fetch`, `firecrawl`, `duckduckgo`, `arxiv`, `context7` |
+| `browser-research` — Browser, Scraping & Research | 10 | `playwright`, `puppeteer`, `browser-mcp`, `chrome-devtools`, `fetch`, `firecrawl`, `duckduckgo`, `arxiv`, `context7`, `altworthy` |
 | `dev-cloud` — Coding, Database, Cloud & Utilities | 12 | `git`, `github`, `filesystem`, `sqlite`, `dbhub`, `replit`, `cloudflare`, `memory`, `sequential-thinking`, `time`, `omp`, `omp-worker` |
 
-Browse the full 39-server reference table in **[CATALOG.md](./CATALOG.md)**, or inspect the clean JSON template in **[mcp_config.example.json](./mcp_config.example.json)**.
+Browse the full 40-server reference table in **[CATALOG.md](./CATALOG.md)**, or inspect the clean JSON template in **[mcp_config.example.json](./mcp_config.example.json)**.
 
 ## CLI Reference
 
@@ -201,7 +201,7 @@ antigravity-mcp-starter-pack/
 ├─ skills/                            # 13 bundled agent skills (UI/UX, coding, docs, browser CLI, motion)
 ├─ tests/cli.test.js                  # Automated tests using `node:test`
 ├─ bundles.json                       # 7 curated MCP bundles by workflow
-├─ catalog.json                       # Metadata index for all 39 MCP servers
+├─ catalog.json                       # Metadata index for all 40 MCP servers
 ├─ CATALOG.md                # Full catalog reference
 ├─ mcp_config.example.json   # Clean single-source-of-truth config template
 ├─ SECURITY.md               # API key & token safety guide

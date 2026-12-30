@@ -35,7 +35,7 @@ test("catalog, bundles, and mcp_config.example.json stay in sync", () => {
 test("list, search, bundles, skills, and doctor succeed", () => {
   const listRes = runCli("list");
   assert.equal(listRes.status, 0);
-  assert.match(listRes.stdout, /Total: 39 servers/);
+  assert.match(listRes.stdout, /Total: 40 servers/);
 
   const searchRes = runCli("search", "figma");
   assert.equal(searchRes.status, 0);
@@ -61,7 +61,7 @@ test("list, search, bundles, skills, and doctor succeed", () => {
 
   const docRes = runCli("doctor");
   assert.equal(docRes.status, 0);
-  assert.match(docRes.stdout, /Catalog servers: 39/);
+  assert.match(docRes.stdout, /Catalog servers: 40/);
   assert.match(docRes.stdout, /Curated bundles: 7/);
   assert.match(docRes.stdout, /Bundled skills:\s+13/);
 });

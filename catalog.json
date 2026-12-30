@@ -252,6 +252,15 @@
       "tags": ["docs", "libraries", "coding", "reference"]
     },
     {
+      "id": "altworthy",
+      "category": "browser-research",
+      "transport": "http",
+      "needsKey": false,
+      "summary": "Cari alternatif untuk layanan Big Tech seperti Gmail dan bandingkan pemilik, harga, serta lisensinya berdasarkan sumber bertanggal.",
+      "install": "Remote HTTP — https://altworthy.com/mcp",
+      "tags": ["software", "alternatives", "comparison", "research"]
+    },
+    {
       "id": "git",
       "category": "dev-cloud",
       "transport": "stdio",
