@@ -4,14 +4,14 @@
 
 # Antigravity MCP & Skills Starter Pack
 
-**39 curated MCP Servers, 7 targeted bundles, dan 13 Bundled Skills untuk Google Antigravity — lengkap dengan CLI installer zero-dependency.**
+**40 curated MCP Servers, 7 targeted bundles, dan 13 Bundled Skills untuk Google Antigravity — lengkap dengan CLI installer zero-dependency.**
 
 Pasang hanya MCP & skill yang benar-benar dibutuhkan proyekmu per nama atau bundle, supaya RAM dan context window AI tetap ringan.
 
 **Bahasa Indonesia** · [English](README.en.md)
 
 [![Release](https://img.shields.io/github/v/release/AdhaRafi/antigravity-mcp-starter-pack?style=flat-square&color=EA4335)](https://github.com/AdhaRafi/antigravity-mcp-starter-pack/releases)
-[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-39-4285F4?style=flat-square)](CATALOG.md)
+[![MCP Servers](https://img.shields.io/badge/MCP%20Servers-40-4285F4?style=flat-square)](CATALOG.md)
 [![Curated Bundles](https://img.shields.io/badge/Bundles-7-34A853?style=flat-square)](#curated-bundles)
 [![Bundled Skills](https://img.shields.io/badge/Bundled%20Skills-13-FF5A1F?style=flat-square)](#struktur-repository)
 [![Node.js >= 20](https://img.shields.io/badge/node-%E2%89%A5%2020-brightgreen?style=flat-square)](package.json)
@@ -30,7 +30,7 @@ Pasang hanya MCP & skill yang benar-benar dibutuhkan proyekmu per nama atau bund
 
 ## Overview
 
-**Antigravity MCP & Skills Starter Pack** adalah katalog kurasi **39 MCP Server**, **7 Bundles**, **13 Bundled Skills**, dan **30+ Plugin/Skills** yang dipakai sehari-hari di **Google Antigravity** (kompatibel juga untuk Claude Code, Cursor, Codex, dan MCP client standar lainnya).
+**Antigravity MCP & Skills Starter Pack** adalah katalog kurasi **40 MCP Server**, **7 Bundles**, **13 Bundled Skills**, dan **30+ Plugin/Skills** yang dipakai sehari-hari di **Google Antigravity** (kompatibel juga untuk Claude Code, Cursor, Codex, dan MCP client standar lainnya).
 
 Repo ini menyediakan:
 - **Katalog terstruktur (`CATALOG.md` & `catalog.json`)** — penjelasan fungsi tiap MCP dalam Bahasa Indonesia biar pemula langsung paham kegunaannya.
@@ -115,17 +115,17 @@ npx skills add remotion-dev/skills
 - **Figma ke Kode + Cek Aksesibilitas (`figma` + `21st` + `antislop` + `ui-ux-designer`):**
   > *"Baca frame Figma ini, buat komponen React-nya, pastikan kontras teks lolos WCAG AA, lalu verifikasi tampilannya lewat Playwright."*
 
-### Kategori MCP (`39` Server)
+### Kategori MCP (`40` Server)
 
 | Kategori | Jumlah | Contoh Server |
 | --- | :---: | --- |
 | `design-ui` — Desain, UI/UX & Frontend | 5 | `21st`, `figma`, `cursor-talk-to-figma`, `figcraft`, `antislop` |
 | `3d-game` — 3D, Animasi & Game | 7 | `blender`, `3dsmax`, `threejs`, `manim`, `mcp-motion`, `lottie-creator`, `lottiefiles` |
 | `content-docs` — Konten, Video & Dokumen | 6 | `flow`, `ffmpeg-studio`, `ffmpeg`, `youtube-transcript`, `docx`, `excel` |
-| `browser-research` — Browser, Scraping & Riset | 9 | `playwright`, `puppeteer`, `browser-mcp`, `chrome-devtools`, `fetch`, `firecrawl`, `duckduckgo`, `arxiv`, `context7` |
+| `browser-research` — Browser, Scraping & Riset | 10 | `playwright`, `puppeteer`, `browser-mcp`, `chrome-devtools`, `fetch`, `firecrawl`, `duckduckgo`, `arxiv`, `context7`, `altworthy` |
 | `dev-cloud` — Coding, Database, Cloud & Utilitas | 12 | `git`, `github`, `filesystem`, `sqlite`, `dbhub`, `replit`, `cloudflare`, `memory`, `sequential-thinking`, `time`, `omp`, `omp-worker` |
 
-Lihat tabel lengkap penjelasan & cara install semua 39 server di **[CATALOG.md](./CATALOG.md)**, atau lihat template JSON mentahnya di **[mcp_config.example.json](./mcp_config.example.json)**.
+Lihat tabel lengkap penjelasan & cara install semua 40 server di **[CATALOG.md](./CATALOG.md)**, atau lihat template JSON mentahnya di **[mcp_config.example.json](./mcp_config.example.json)**.
 
 ## CLI Reference
 
@@ -202,7 +202,7 @@ antigravity-mcp-starter-pack/
 ├─ skills/                            # 13 bundled agent skills (UI/UX, coding, docs, browser CLI, motion)
 ├─ tests/cli.test.js                  # Test otomatis berbasis `node:test`
 ├─ bundles.json                       # 7 paket kurasi MCP per kebutuhan
-├─ catalog.json                       # Indeks metadata 39 MCP server
+├─ catalog.json                       # Indeks metadata 40 MCP server
 ├─ CATALOG.md                # Dokumentasi lengkap seluruh MCP server
 ├─ mcp_config.example.json   # Single source of truth template config bersih
 ├─ SECURITY.md               # Panduan keamanan API key & token

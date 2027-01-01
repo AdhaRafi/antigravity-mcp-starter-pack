@@ -42,6 +42,9 @@
     "context7": {
       "url": "https://mcp.context7.com/mcp"
     },
+    "altworthy": {
+      "url": "https://altworthy.com/mcp"
+    },
     "cursor-talk-to-figma": {
       "command": "node",
       "args": [

@@ -1,6 +1,6 @@
 # Katalog Lengkap MCP Servers
 
-Daftar lengkap **39 MCP Server** yang tersedia di [`catalog.json`](./catalog.json) dan [`mcp_config.example.json`](./mcp_config.example.json), dikelompokkan per kategori.
+Daftar lengkap **40 MCP Server** yang tersedia di [`catalog.json`](./catalog.json) dan [`mcp_config.example.json`](./mcp_config.example.json), dikelompokkan per kategori.
 
 Gunakan CLI untuk memasang hanya server yang kamu butuhkan:
 
@@ -58,6 +58,7 @@ node bin/cli.js install --bundle core-dev
 | `duckduckgo` | stdio | Tidak | Pencarian web cepat lewat DuckDuckGo tanpa API key. | `npx -y duckduckgo-mcp-server` |
 | `arxiv` | stdio | Tidak | Cari, baca metadata, dan ekstrak isi paper riset ilmiah dari arXiv. | `npx -y @cyanheads/arxiv-mcp-server` |
 | `context7` | HTTP | Tidak | Ambil dokumentasi library/framework versi terbaru agar AI tidak memakai API usang. | Remote HTTP (`https://mcp.context7.com/mcp`) |
+| `altworthy` | HTTP | Tidak | Cari alternatif untuk layanan Big Tech seperti Gmail dan bandingkan pemilik, harga, serta lisensinya berdasarkan sumber bertanggal. | Remote HTTP (`https://altworthy.com/mcp`) |
 
 ## 5. Coding, Database, Cloud & Utilitas (`dev-cloud`)
 
